@@ -127,7 +127,7 @@ footer{
 </header>
 
 <section class="hero">
-    <img src="https://cdn-icons-png.flaticon.com/512/616/616494.png" alt="Abelha">
+    <img src="IMAGEM.png.jpeg" alt="Abelha">
     <p>
         Descubra como as abelhas ajudam a natureza, a agricultura e o futuro sustentável!
     </p>
